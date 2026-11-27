@@ -95,4 +95,4 @@ with st.form("enquiry"):
             st.success("Prototype only: this enquiry has not been sent or saved.")
 
 st.markdown('<footer><div class="logo">THE STUDIO</div><div class="tagline">PHOTOGRAPHY &amp; STORIES</div><p>© The Studio · Photography &amp; Stories</p></footer>', unsafe_allow_html=True)
-st.caption("Design prototype only. Enquiries are not stored; shop, payments, bookings and admin tools are not live.")\n
+st.caption("Design prototype only. Enquiries are not stored; shop, payments, bookings and admin tools are not live.")
